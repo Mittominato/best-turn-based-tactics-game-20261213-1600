@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Cartographers — sky-island tactics</title>
+<meta name="description" content="Turn-based tactics on drifting sky-islands: six classes, terrain cover and height, damage forecasts, enemy AI, three campaign charts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brand-lantern">✦</span> Lantern Cartographers</div>
+    <div id="mission">
+      <div id="mission-title">Chart I — The Drowned Causeway</div>
+      <div id="mission-sub">Rout the Ashen Surveyors</div>
+    </div>
+    <div id="top-actions">
+      <button id="btn-campaign" title="Campaign charts (C)">🗺 Charts</button>
+      <button id="btn-help" title="How to play (H)">? Help</button>
+      <button id="btn-mute" title="Sound on/off (M)">♪ Sound</button>
+    </div>
+  </header>
+
+  <div id="ribbon-wrap">
+    <div id="phase-label">Your turn · Round 1</div>
+    <div id="ribbon" title="Initiative order — fastest acts first in the ribbon"></div>
+    <button id="btn-endturn">End turn ⏎</button>
+  </div>
+
+  <main id="stage">
+    <div id="board-wrap">
+      <canvas id="board" width="896" height="640"></canvas>
+      <div id="banner" class="hidden"></div>
+      <div id="overlay" class="hidden"></div>
+    </div>
+    <aside id="panel">
+      <section id="inspector" class="card"></section>
+      <section id="forecast" class="card hidden"></section>
+      <section id="actions" class="card"></section>
+      <section id="log-card" class="card">
+        <h3>Battle log</h3>
+        <div id="log"></div>
+      </section>
+    </aside>
+  </main>
+
+  <footer id="hintbar">
+    Click a blue cartographer · blue tiles = move · red tiles = attack range ·
+    hover shows the path · <b>U</b> undo move · <b>W</b> wait · <b>Enter</b> end turn · arrows + Enter work too
+  </footer>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
